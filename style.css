@@ -1,0 +1,131 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+/* .navbar {
+    display: grid;
+
+    /* 3 columns */
+    /* grid-template-columns: repeat(auto-fill,minmax(1fr 3fr 1fr)); */
+
+    /* align-items: center;
+    padding: 20px 50px;
+    background: #222;
+}
+
+.logo {
+    color: blue;
+    font-size: 26px;
+    font-weight: 800;
+    font-family: sans-serif;
+}
+
+.menu {
+    display: flex;
+    justify-content: center;
+    list-style: none;
+    gap: 30px;
+}
+
+.menu a {
+    color: white;
+    text-decoration: none;
+    font-size: 18px;
+    font-weight: 450;
+}
+
+button {
+    justify-self: end;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 20px;
+    background-color: blue;
+    color: white;
+    font-size: 18px;
+    font-weight: 500;
+}
+.container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(200px, 1fr));
+    gap: 10px;
+    width: 100%;
+    margin-top: 180px;
+}
+.container div {
+    background-color: blue;
+    height: 150px;
+    border: none;
+    border-radius: 10px;
+}
+.container div:hover {
+     transform: translateY(+4px);
+}
+div h1 {
+    color: white;
+    font-family: sans-serif;
+    font-size: 24px;
+    font-weight: 800;
+}
+/* footer */
+/* footer {
+    width: 100%;
+    height: 100px;
+    background-color: black;
+    margin-top: 90px;
+}
+footer h1 {
+    color: white;
+    font-family: sans-serif;
+    font-size: 24px;
+    font-weight: 800;
+    text-align: center;
+    padding-top: 20px;
+}
+footer p {
+    color: blue;
+    font-family: serif;
+    font-size: 18px;
+    font-weight: 800;
+    text-align: center;
+    padding-top: 5px;
+} */
+ *{
+    margin: 0;
+    padding: 0;
+}
+h1 {
+    color: red;
+    background-color: blue;
+    font-family: sans-serif;
+    font-size: 34px;
+    font-weight: 700;
+    text-align: center;
+}
+.container{
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(200px, 1fr));
+    gap: 15px;
+    width: 100%;
+    place-items: center;
+    height: 100vh;
+}
+.box{
+    background: blue;
+    height: 100px;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    font-size: 18px;
+    font-family: sans-serif;
+    font-weight: 700;
+    border-radius: 10px;
+    border: none;
+}
+.box:hover {
+    transform: translateY(+4px);
+    /* background: red; */
+    color: red;
+}
